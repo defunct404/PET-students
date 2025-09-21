@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\vs projects\\pet-students\\pet-students\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|solutionrelative:pet-students\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\vs projects\\pet-students\\pet-students\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|solutionrelative:pet-students\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\vs projects\\pet-students\\pet-students\\views\\students\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|solutionrelative:pet-students\\views\\students\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\vs projects\\pet-students\\pet-students\\views\\students\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|solutionrelative:pet-students\\views\\students\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\vs projects\\pet-students\\pet-students\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E845CEBC-371C-45FE-A454-3C434D79A560}|PET-students\\PET-students.csproj|solutionrelative:pet-students\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Students\\Add.cshtml",
+              "RelativeDocumentMoniker": "PET-students\\Views\\Students\\Add.cshtml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Students\\Add.cshtml",
+              "RelativeToolTip": "PET-students\\Views\\Students\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-21T12:37:09.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PET-students\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PET-students\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-21T12:25:56.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "PET-students\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "PET-students\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wCUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T09:50:43.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PET-students\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "PET-students\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-21T12:02:37.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Students\\List.cshtml",
+              "RelativeDocumentMoniker": "PET-students\\Views\\Students\\List.cshtml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\vs projects\\PET-students\\PET-students\\Views\\Students\\List.cshtml",
+              "RelativeToolTip": "PET-students\\Views\\Students\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-21T11:59:57.761Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
